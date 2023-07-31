@@ -1,4 +1,4 @@
-## Overview 
+### Overview 
 This section discusses all API endpoints that are critical for managing user subscriptions. With these APIs, You can query your existing subscriptions, as well as activate or deactivate a user's subscription.
 
 ### Get all Subscriptions
